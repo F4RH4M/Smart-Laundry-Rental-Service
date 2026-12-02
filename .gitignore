@@ -1,0 +1,18 @@
+# Visual Studio
+.vs/
+bin/
+obj/
+*.suo
+*.user
+*.pdb
+*.cache
+
+# Database backups / data files (use Database/schema.sql + seed.sql instead)
+*.bak
+*.mdf
+*.ldf
+*.ndf
+
+# Archives
+*.rar
+*.zip
